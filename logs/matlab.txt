@@ -1,0 +1,19 @@
+MATLAB R2026b, run on 27.12.2026: matlab/model.m and matlab/explore.m
+
+== model.m
+    t_hot    first                    second                   p_mid     p_out 
+    _____    ______    ____________________________________    ______    ______
+
+      80     "TiFe"    "Ti0.98Zr0.02V0.43Fe0.09Cr0.05Mn1.5"    23.714    60.711
+     100     "TiFe"    "MmNi5"                                 39.319    121.91
+     120     "TiFe"    "MmNi5"                                 61.721    168.96
+     150     "TiFe"    "Ti0.98Zr0.02V0.43Fe0.09Cr0.05Mn1.5"    111.26    261.13
+
+== explore.m
+    p_target    t_min     first                    second               
+    ________    ______    ______    ____________________________________
+
+       50       72.615    "TiFe"    "Ti0.98Zr0.02V0.43Fe0.09Cr0.05Mn1.5"
+      100       88.939    "TiFe"    "MmNi5"                             
+      200       131.34    "TiFe"    "MmNi5"                             
+      300       158.51    "TiFe"    "Ti0.98Zr0.02V0.43Fe0.09Cr0.05Mn1.5"

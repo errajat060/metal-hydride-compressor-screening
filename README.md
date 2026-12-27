@@ -19,7 +19,7 @@
 
 Binder needs no account; the first start can take a few minutes. Colab needs a Google account.
 
-[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md) · [Slides on all five studies](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/overview.pptx)
+[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [All results in Excel](results/all_results.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md) · [Slides on all five studies](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/overview.pptx)
 
 ![Animation of the main result](figures/animation.gif)
 
@@ -57,7 +57,12 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | GAMS 55 | [gams/model.gms](gams/model.gms) | optimization |
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | the same question as a mixed-integer program |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
+| Python and JavaScript (Plotly) | [python/reading_page.py](python/reading_page.py), [docs/index.html](docs/index.html) | animated reading page with sliders |
+| Excel | [results/all_results.xlsx](results/all_results.xlsx) | all result tables in one file |
+| VS Code | [.vscode/tasks.json](.vscode/tasks.json) | **Terminal > Run Task** starts Python, GAMS, MATLAB or the comparison |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |
+| Input values | [INPUTS.md](INPUTS.md) | every input with its source |
+| Run logs | [logs](logs) | what Python, GAMS and MATLAB printed in the last run |
 | Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
@@ -87,6 +92,7 @@ The CSV and JSON files in `results/` were produced by the programs in this repos
 pip install -r requirements.txt
 python python/run_all.py
 python python/animate.py
+python python/reading_page.py
 python -m pytest tests
 ```
 

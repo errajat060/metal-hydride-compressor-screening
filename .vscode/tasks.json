@@ -1,0 +1,61 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Python: animated reading page",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "python/reading_page.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Python: all results and figures",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "python/run_all.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "GAMS: both models",
+      "type": "shell",
+      "command": "gams model.gms lo=2 && gams explore.gms lo=2",
+      "options": {
+        "cwd": "${workspaceFolder}/gams"
+      },
+      "osx": {
+        "options": {
+          "cwd": "${workspaceFolder}/gams",
+          "env": {
+            "PATH": "${env:PATH}:/Library/Frameworks/GAMS.framework/Versions/Current/Resources"
+          }
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "MATLAB: both scripts",
+      "type": "shell",
+      "command": "matlab -batch \"run('matlab/model.m'); run('matlab/explore.m')\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Compare Python, MATLAB and GAMS",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "pytest",
+        "tests"
+      ],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
