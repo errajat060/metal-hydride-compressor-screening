@@ -1,0 +1,6 @@
+# The language bar on GitHub counts the model code; paper, notebook and web page are documents
+*.tex linguist-documentation
+*.ipynb linguist-documentation
+docs/** linguist-documentation
+*.m linguist-language=MATLAB
+*.gms linguist-language=GAMS
