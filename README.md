@@ -74,7 +74,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | Outlet pressure at 150 °C, bar | 261.13 | 261.13 | 261.13 |  |
 | Lowest temperature for 100 bar, °C |  | 88.939 | 88.939 | 88.939 |
 
-An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, and GitHub runs them on Linux, Windows and macOS.
+An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, GitHub runs them on Linux and Windows, and I ran them on a Mac.
 
 ## Knowledge used in this project
 
