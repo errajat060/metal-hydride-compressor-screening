@@ -2,7 +2,9 @@
 
 **Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 
-[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md)
+[![Tests](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml)
+
+[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md)
 
 ![Animation of the main result](figures/animation.gif)
 
@@ -18,6 +20,8 @@ Some metals soak up hydrogen like a sponge when they are cold and push it out ag
 Yes, on paper to 122 bar with TiFe and MmNi5. It needs about 9 kWh of heat per kilogram, so it only makes sense with heat that would otherwise be wasted.
 
 </details>
+
+Want to understand the calculation? The [lesson](LESSON.md) builds it up step by step.
 
 ## Results
 
@@ -39,6 +43,7 @@ Yes, on paper to 122 bar with TiFe and MmNi5. It needs about 9 kWh of heat per k
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | the same question as a mixed-integer program |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |
+| Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
 The [tests](tests) check that the programs agree.
