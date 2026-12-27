@@ -4,6 +4,7 @@
 
 [![Tests](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/metal-hydride-compressor-screening/)
 [![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/paper.pdf)
 
@@ -26,6 +27,8 @@ Binder needs no account; the first start can take a few minutes. Colab needs a G
 ## New to the topic? Start here
 
 Some metals soak up hydrogen like a sponge when they are cold and push it out again at a much higher pressure when they are warm. Two such metals in a row make a compressor without moving parts that runs on heat. This study tests all 110 ordered pairs of eleven known alloys.
+
+**[Open the animated page](https://errajat060.github.io/metal-hydride-compressor-screening/)**: charts, sliders and a 3D view in the browser, no installation.
 
 **Guess first:** Can hot water at 100 °C compress hydrogen from 10 bar to more than 100 bar?
 
@@ -57,7 +60,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | GAMS 55 | [gams/model.gms](gams/model.gms) | optimization |
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | the same question as a mixed-integer program |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
-| Python and JavaScript (Plotly) | [python/reading_page.py](python/reading_page.py), [docs/index.html](docs/index.html) | animated reading page with sliders |
+| Python and JavaScript (Plotly) | [python/reading_page.py](python/reading_page.py), [open the page](https://errajat060.github.io/metal-hydride-compressor-screening/) | animated reading page with sliders |
 | Excel | [results/all_results.xlsx](results/all_results.xlsx) | all result tables in one file |
 | VS Code | [.vscode/tasks.json](.vscode/tasks.json) | **Terminal > Run Task** starts Python, GAMS, MATLAB or the comparison |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |

@@ -32,7 +32,7 @@ python python/animate.py
 python -m pytest tests
 ```
 
-The last line checks that Python, MATLAB and GAMS agree. For the guided tour type `jupyter lab notebook.ipynb`. To read the animated page, download the repository and open `docs/index.html` in a browser; it needs the internet to load Plotly. In VS Code open the folder, choose your Python interpreter and use **Terminal > Run Task** to start Python, GAMS, MATLAB or the comparison.
+The last line checks that Python, MATLAB and GAMS agree. For the guided tour type `jupyter lab notebook.ipynb`. The animated page is online at https://errajat060.github.io/metal-hydride-compressor-screening/. In VS Code open the folder, choose your Python interpreter and use **Terminal > Run Task** to start Python, GAMS, MATLAB or the comparison.
 
 ## 4. MATLAB
 
