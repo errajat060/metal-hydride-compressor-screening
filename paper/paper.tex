@@ -1,7 +1,7 @@
 \documentclass[conference,a4paper]{IEEEtran}
 \usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
 \usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={Which metal hydride pair compresses hydrogen best with low-grade heat?},pdfauthor={Rajat Kumar}}\urlstyle{same}
-\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true,showstringspaces=false}
 \emergencystretch=1.5em
 \title{Which metal hydride pair compresses hydrogen best with low-grade heat?}
 \author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/metal-hydride-compressor-screening}\\27 December 2026}}
@@ -54,8 +54,12 @@ The enthalpy sits in an exponent, so small errors matter. With a random error of
 
 \subsection{Is there enough waste heat?}
 The alkaline plant in the first study of this series gives off 10.0 kWh of heat per kilogram of hydrogen at full load and 80 \textdegree C. The 80 \textdegree C pair needs 9.0 kWh/kg. The amounts match, but the bed would have to be colder than the source for heat to flow, so in practice the pressure would be lower or a heat pump would be needed.
+
+\subsection{How warm must the source be?}
+The question can be turned around. With the best pair for each target, 50 bar needs a source of at least 73 \textdegree C, 100 bar needs 89 \textdegree C, 200 bar needs 131 \textdegree C and 300 bar needs 159 \textdegree C. The alloys must reach these temperatures themselves, so a real source has to be warmer.
+
 \section{Verification}
-Python and MATLAB test all 110 ordered pairs. GAMS selects the pair with a mixed-integer program that maximizes the logarithm of the outlet pressure. The four best outlet pressures agree within a relative difference of $10^{-6}$. The pressure equation is solved by Newton steps in Python and GAMS and by a bracketing root finder in MATLAB. The tests in the repository repeat these comparisons.
+Python and MATLAB test all 110 ordered pairs. GAMS selects the pair with a mixed-integer program that maximizes the logarithm of the outlet pressure. The four best outlet pressures agree within a relative difference of $10^{-6}$. The pressure equation is solved by Newton steps in Python and GAMS and by a bracketing root finder in MATLAB. The lowest source temperatures come from root finding (fzero) over all pairs in MATLAB and from a second mixed-integer program in GAMS; they agree within 0.001 K. The tests in the repository repeat these comparisons.
 \section{Limitations}
 The study covers equilibrium only. Plateau slope, kinetics, heat transfer, cycle time, activation, poisoning and price of the alloys are missing, and the real-gas correction is a simple one that is less certain above about 200 bar. The usable capacity is the same for all alloys, which affects the heat demand but not the pressures.
 \section{Conclusion}
@@ -75,7 +79,14 @@ All code, input data and results are in the repository named above under the MIT
 \end{thebibliography}
 \clearpage\onecolumn\appendices
 \section{MATLAB Code}
+\subsection{Main model}
 \lstinputlisting[language=Matlab]{../matlab/model.m}
+\subsection{Further study}
+\lstinputlisting[language=Matlab]{../matlab/explore.m}
+
 \section{GAMS Code}
+\subsection{Main model}
 \lstinputlisting{../gams/model.gms}
+\subsection{Further study}
+\lstinputlisting{../gams/explore.gms}
 \end{document}
