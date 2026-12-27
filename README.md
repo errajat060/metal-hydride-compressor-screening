@@ -3,6 +3,21 @@
 **Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 
 [![Tests](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
+[![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/paper.pdf)
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](python)
+[![MATLAB](https://img.shields.io/badge/MATLAB-e16737)](matlab)
+[![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](gams)
+[![Excel](https://img.shields.io/badge/Excel-217346)](results/calculator.xlsx)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)](notebook.ipynb)
+
+**Run it in your browser and move the sliders:**
+[![Launch on Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/metal-hydride-compressor-screening/main?urlpath=lab/tree/notebook.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/errajat060/metal-hydride-compressor-screening/blob/main/notebook.ipynb)
+
+Binder needs no account; the first start can take a few minutes. Colab needs a Google account.
 
 [Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md) · [Slides on all five studies](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/overview.pptx)
 
