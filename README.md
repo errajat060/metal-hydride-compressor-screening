@@ -46,7 +46,21 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
-The [tests](tests) check that the programs agree.
+### Same question, same answer
+
+| Result | Python | MATLAB | GAMS | Excel |
+|---|---|---|---|---|
+| Outlet pressure at 100 °C, bar | 121.91 | 121.91 | 121.91 |  |
+| Outlet pressure at 150 °C, bar | 261.13 | 261.13 | 261.13 |  |
+| Lowest temperature for 100 bar, °C |  | 88.939 | 88.939 | 88.939 |
+
+An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, and GitHub runs them on Linux, Windows and macOS.
+
+## Knowledge used in this project
+
+**Engineering and economics:** thermodynamics of metal hydrides, real-gas behaviour, material screening, Monte Carlo uncertainty analysis, integer programming, use of waste heat.
+
+**Software:** Python, NumPy, SciPy, pandas, Matplotlib, Jupyter, MATLAB, GAMS, Excel, LaTeX, Git and GitHub Actions.
 
 ## Data
 
