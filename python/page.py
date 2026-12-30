@@ -10,9 +10,11 @@ details{border-left:4px solid #d9730d;padding:4px 0 4px 16px;margin:24px 0}summa
 label{display:block;margin:0 0 18px;max-width:520px}output{float:right;font-weight:bold}input{width:100%;accent-color:#1f5fa8}#ans{font-size:22px;border-left:4px solid #d9730d;padding-left:14px}
 .wide{overflow-x:auto}table{border-collapse:collapse;font-size:15px;width:100%}td,th{text-align:left;vertical-align:top;padding:7px 12px 7px 0;border-bottom:1px solid #dde4ec}small{color:#52606d}'''
 JS = '''const C=['#1f5fa8','#d9730d','#2e8b57','#7a7a7a'],still=matchMedia('(prefers-reduced-motion: reduce)').matches,$=i=>document.getElementById(i),cfg={responsive:true,displayModeBar:false};
-const lay=(c,extra)=>Object.assign({height:400,margin:{l:64,r:12,t:34,b:56},font:{family:'Arial',size:14},legend:{orientation:'h',y:1.13},barmode:'group',hovermode:'x unified',xaxis:{title:{text:c.x},range:c.xr,type:c.bar?'category':'linear'},yaxis:{title:{text:c.y},range:c.yr,type:c.log?'log':'linear',...(c.log?{dtick:1}:{})}},extra||{});
+const lay=(c,extra)=>Object.assign({height:400,margin:{l:64,r:12,t:34,b:56},font:{family:'Arial',size:14},legend:{orientation:'h',y:1.13},barmode:'group',hovermode:'x unified',xaxis:{title:{text:c.x},range:c.xr,type:c.bar?'category':'linear',automargin:true,...(c.bar?{tickangle:0}:{})},yaxis:{title:{text:c.y},range:c.yr,type:c.log?'log':'linear',...(c.log?{dtick:1}:{})}},extra||{});
+// narrow screens: bar labels on several lines, and the 3D camera further away so that the axis names stay visible
+const wrap=v=>innerWidth>760?v:v.replace(/(.{1,9})(\\s|$)/g,'$1<br>').replace(/<br>$/,''),far=()=>Math.min(2.2,Math.max(1,620/$('c3').clientWidth));
 function frame(k,f){const c=S.chapters[k],t=c.traces.map((q,i)=>{const n=Math.max(1,Math.round(f*q.x.length));
-  return c.bar?{type:'bar',name:q.name,x:q.x,y:q.y.map(v=>v*f),text:f<1?undefined:q.y.map(v=>v.toFixed(c.dec??2)),textposition:'outside',cliponaxis:false,marker:{color:C[i]}}:{mode:'lines',name:q.name,x:q.x.slice(0,n),y:q.y.slice(0,n),line:{color:C[i],width:3,dash:q.dash||'solid'}};});
+  return c.bar?{type:'bar',name:q.name,x:q.x.map(wrap),y:q.y.map(v=>v*f),text:f<1?undefined:q.y.map(v=>v.toFixed(c.dec??2)),textposition:'outside',cliponaxis:false,marker:{color:C[i]}}:{mode:'lines',name:q.name,x:q.x.slice(0,n),y:q.y.slice(0,n),line:{color:C[i],width:3,dash:q.dash||'solid'}};});
   Plotly.react('c'+k,t,lay(c,{showlegend:c.traces.length>1}),cfg);}
 function play(k){if(still)return frame(k,1);const a=performance.now();(function go(b){const f=Math.min(1,(b-a)/1500);frame(k,f);if(f<1)requestAnimationFrame(go);})(a);}
 S.chapters.forEach((c,k)=>frame(k,still?1:.02));
@@ -25,10 +27,11 @@ const T=S.tool;function tool(){const i=+$('s0').value,j=+$('s1').value;[i,j].for
 // the same results as a surface; the orange point follows the sliders
 const Z=T.val.map(r=>r.map(v=>v===null||v>T.yr[1]?null:v)),ax=t=>({title:{text:t,font:{size:12}},tickfont:{size:11}});
 Plotly.newPlot('c3',[{type:'surface',x:T.s[1].v,y:T.s[0].v,z:Z,colorscale:[[0,'#dbe8f6'],[.5,'#6fa3d8'],[1,'#123e6e']],showscale:false,hovertemplate:T.s[1].name+' %{x} '+T.s[1].unit+'<br>'+T.s[0].name+' %{y} '+T.s[0].unit+'<br>%{z:.2f}<extra></extra>',contours:{z:{show:true,color:'#ffffff',width:1}}},{type:'scatter3d',mode:'markers',x:[0],y:[0],z:[0],marker:{size:7,color:C[1]},hoverinfo:'skip'}],
- {height:520,margin:{l:0,r:0,t:0,b:0},showlegend:false,font:{family:'Arial'},scene:{xaxis:ax(T.s[1].name+', '+T.s[1].unit),yaxis:ax(T.s[0].name+', '+T.s[0].unit),zaxis:ax(T.y),camera:{eye:{x:1.5,y:-1.6,z:.8}}}},cfg);
+ {height:520,margin:{l:0,r:0,t:0,b:0},showlegend:false,font:{family:'Arial'},scene:{xaxis:ax(T.s[1].name+', '+T.s[1].unit),yaxis:ax(T.s[0].name+', '+T.s[0].unit),zaxis:ax(T.y),camera:{eye:{x:1.5*far(),y:-1.6*far(),z:.8*far()}}}},cfg);
 function dot(){const i=+$('s0').value,j=+$('s1').value;Plotly.restyle('c3',{x:[[T.s[1].v[j]]],y:[[T.s[0].v[i]]],z:[[Z[i][j]]]},[1]);}dot();
-function turn(){if(still)return;const a=performance.now();(function go(b){const f=Math.min(1,(b-a)/6000),w=-.82+f*2*Math.PI;Plotly.relayout('c3',{'scene.camera.eye':{x:2.2*Math.cos(w),y:2.2*Math.sin(w),z:.8}});if(f<1)requestAnimationFrame(go);})(a);}
-$('t3').onclick=turn;'''
+function turn(){if(still)return;const a=performance.now();(function go(b){const f=Math.min(1,(b-a)/6000),w=-.82+f*2*Math.PI;Plotly.relayout('c3',{'scene.camera.eye':{x:2.2*far()*Math.cos(w),y:2.2*far()*Math.sin(w),z:.8*far()}});if(f<1)requestAnimationFrame(go);})(a);}
+$('t3').onclick=turn;
+let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth===wide)return;wide=innerWidth;S.chapters.forEach((c,k)=>{if(c.bar)frame(k,1);});Plotly.relayout('c3',{'scene.camera.eye':{x:1.5*far(),y:-1.6*far(),z:.8*far()}});});'''
 
 def line(name, x, y, dash=None):
     r = lambda v: [None if w is None else round(float(w), 4) for w in v]; return dict(name=name, x=r(x), y=r(y), **({'dash': dash} if dash else {}))
@@ -50,7 +53,7 @@ def build(s):
 <section><h2>All results in 3D</h2><p>Every combination of the two sliders in one picture. Drag to turn it. The orange point shows your choice.</p><div id="c3" style="height:520px"></div><button id="t3" type="button">Turn once</button></section>
 <section><h2>Input values and where they come from</h2><div class="wide"><table><tr><th>Input</th><th>Value</th><th>Source</th></tr>{rows}</table></div></section>
 <section><h2>What the model leaves out</h2><p>{s["limits"]}</p><p>This is an independent working paper. It is not peer reviewed and not a publication of the university.</p>
-<p><a href="{blob}paper/paper.pdf">Paper</a> · <a href="{blob}LESSON.md">Lesson with code</a> · <a href="https://github.com/errajat060/{s["repo"]}">Code</a> · <a href="{blob}README.md#thanks-to-the-authors-this-work-relies-on">All references</a></p><small>Text, figures and code: MIT licence.</small></section>
+<p><a href="{blob}paper/paper.pdf">Paper</a> · <a href="{blob}LESSON.md">Lesson with code</a> · <a href="https://github.com/errajat060/{s["repo"]}">Code</a> · <a href="{blob}README.md#thanks-to-the-authors-this-work-relies-on">All references</a> · <a href="https://github.com/errajat060/energy-modelling-projects">Portfolio</a> · <a href="https://www.linkedin.com/in/rajat-k-914028201/">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Rajat-Kumar-88">ResearchGate</a></p><small>Text, figures and code: MIT licence.</small></section>
 </main><script>const S={data};
 {JS}</script></body></html>'''
     (HERE/'docs').mkdir(exist_ok=True); (HERE/'docs/index.html').write_text(html, encoding='utf-8')
