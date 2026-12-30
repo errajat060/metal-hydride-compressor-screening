@@ -7,7 +7,6 @@
 [![Tests](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/metal-hydride-compressor-screening/)
-[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/paper.pdf)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
@@ -115,20 +114,7 @@ It is based on the public thesis topics of the Chair of Thermal Energy Technolog
 
 ## Thanks to the authors this work relies on
 
-### BTU Cottbus-Senftenberg
-
-- S. Jana and L. Röntzsch, "Sequentially coupled lumped-parameter modelling of a double-stage metal hydride hydrogen compressor," *International Journal of Hydrogen Energy*, vol. 291, Art. no. 158499, 2026, doi: 10.1016/j.ijhydene.2026.158499. https://doi.org/10.1016/j.ijhydene.2026.158499
-- S. Jana, N. Chauhan, P. Muthukumar, and L. Röntzsch, "Transient Analysis and Performance Prediction of a Metal Hydride Based Thermal Energy Storage System with Integrated Cooling and Heat Upgradation," *Heat Transfer Engineering*, vol. 47, pp. 1218–1230, 2025, doi: 10.1080/01457632.2025.2521599. https://doi.org/10.1080/01457632.2025.2521599
-
-### Other sources
-
-- BTU Cottbus-Senftenberg, Chair of Thermal Energy Technology (2026). Topics for theses (in German), page dated 26.03.2026. https://www.b-tu.de/fg-thermische-energietechnik/lehre/abschlussarbeiten
-- P. Modi and K.-F. Aguey-Zinsou, "Room Temperature Metal Hydrides for Stationary and Heat Storage Applications: A Review," *Frontiers in Energy Research*, vol. 9, Art. no. 616115, 2021, doi: 10.3389/fenrg.2021.616115. https://doi.org/10.3389/fenrg.2021.616115
-- G. Sandrock, "A panoramic overview of hydrogen storage alloys from a gas reaction point of view," *Journal of Alloys and Compounds*, vol. 293-295, pp. 877–888, 1999, doi: 10.1016/s0925-8388(99)00384-9. https://doi.org/10.1016/s0925-8388(99)00384-9
-- M. Lototskyy, V. Yartys, B. Pollet, and R. Bowman, "Metal hydride hydrogen compressors: A review," *International Journal of Hydrogen Energy*, vol. 39, pp. 5818–5851, 2014, doi: 10.1016/j.ijhydene.2014.01.158. https://doi.org/10.1016/j.ijhydene.2014.01.158
-- M. V. Lototskyy, V. A. Yartys, B. P. Tarasov, R. V. Denys, J. Eriksen, M. S. Bocharnikov, S. Tai, and V. Linkov, "Modelling of metal hydride hydrogen compressors from thermodynamics of hydrogen – Metal interactions viewpoint: Part II. Assessment of the performance of metal hydride compressors," *International Journal of Hydrogen Energy*, vol. 46, pp. 2339–2350, 2021, doi: 10.1016/j.ijhydene.2020.10.080. https://doi.org/10.1016/j.ijhydene.2020.10.080
-- A. Parida, P. Muthukumar, and A. Dalal, "Experimental evaluation of hydrogen transfer dynamics in a multistage metal hydride hydrogen compressor," *Journal of Alloys and Compounds*, vol. 1045, Art. no. 184482, 2025, doi: 10.1016/j.jallcom.2025.184482. https://doi.org/10.1016/j.jallcom.2025.184482
-- L. Fleming, M. Passing, J. Puszkiel, T. Klassen, and J. Jepsen, "A Metal Hydride Compressor Concept using Hydrogen as a Heat Transfer Fluid," *Communications Engineering*, vol. 5, Art. no. 49, 2026, doi: 10.1038/s44172-026-00615-6. https://doi.org/10.1038/s44172-026-00615-6
+The [paper](paper/paper.pdf) names the authors, with DOIs, whose data and ideas I use. Thank you for making them available.
 
 ## Limits
 
