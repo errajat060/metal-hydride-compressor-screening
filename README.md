@@ -110,7 +110,7 @@ In MATLAB run `matlab/model.m` and `matlab/explore.m`; no toolbox is needed. In 
 
 ## Where the question comes from
 
-It is based on the public thesis topics of the Chair of Thermal Energy Technology at BTU Cottbus-Senftenberg: *Entwicklung von Modellen (COMSOL) und Simulation eines auf Metallhydriden basierenden Wasserstoffverdichtungssystems* ([list of topics](https://www.b-tu.de/fg-thermische-energietechnik/lehre/abschlussarbeiten)). This is an independent working paper. It is not peer reviewed, and it is not a publication of the university or the chair.
+It is based on the public list of topics of the Chair of Thermal Energy Technology at BTU Cottbus-Senftenberg: *Entwicklung von Modellen (COMSOL) und Simulation eines auf Metallhydriden basierenden Wasserstoffverdichtungssystems* ([list of topics](https://www.b-tu.de/fg-thermische-energietechnik/lehre/abschlussarbeiten)). This is an independent working paper. It is not peer reviewed, and it is not a publication of the university or the chair.
 
 ## Thanks to the authors this work relies on
 
