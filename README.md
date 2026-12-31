@@ -135,6 +135,11 @@ See the section *Limitations* in the paper.
 - [Pipeline or on-site electrolysis? Hydrogen for a 100 MW consumer in south-west Germany](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany)
 - [What is a flexible electrolyzer worth on the German electricity market of 2025?](https://github.com/errajat060/electrolyzer-day-ahead-market-2025)
 
+## Questions and thanks
+
+- **A question or a mistake?** [Open an issue](https://github.com/errajat060/metal-hydride-compressor-screening/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
+- **Was it useful?** A star helps other people find it. If you use a number, a figure or code, please cite it: GitHub shows "Cite this repository" on the right.
+
 ## Licence
 
 Code, text and figures: [MIT](LICENSE).
