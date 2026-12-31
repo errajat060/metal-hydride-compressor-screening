@@ -1,0 +1,318 @@
+{
+ "# % of the alloy mass": [
+  "# % der Legierungsmasse",
+  "# % della massa della lega"
+ ],
+ "# J/(kg K)": [
+  "=",
+  "="
+ ],
+ "# bar with Ti-Zr-V-Fe-Cr-Mn and MmNi5": [
+  "# bar mit Ti-Zr-V-Fe-Cr-Mn und MmNi5",
+  "# bar con Ti-Zr-V-Fe-Cr-Mn e MmNi5"
+ ],
+ "# bar with TiFe and MmNi5": [
+  "# bar mit TiFe und MmNi5",
+  "# bar con TiFe e MmNi5"
+ ],
+ "# bar with TiFe and Ti-Zr-V-Fe-Cr-Mn": [
+  "# bar mit TiFe und Ti-Zr-V-Fe-Cr-Mn",
+  "# bar con TiFe e Ti-Zr-V-Fe-Cr-Mn"
+ ],
+ "# bar with TiFe and TiMn1.#": [
+  "# bar mit TiFe und TiMn1.#",
+  "# bar con TiFe e TiMn1.#"
+ ],
+ "# bar with TiMn1.# and MmNi5": [
+  "# bar mit TiMn1.# und MmNi5",
+  "# bar con TiMn1.# e MmNi5"
+ ],
+ "# bar with TiMn1.# and Ti-Zr-V-Fe-Cr-Mn": [
+  "# bar mit TiMn1.# und Ti-Zr-V-Fe-Cr-Mn",
+  "# bar con TiMn1.# e Ti-Zr-V-Fe-Cr-Mn"
+ ],
+ "# bar, # °C": [
+  "=",
+  "="
+ ],
+ "# in the logarithm of the pressure": [
+  "# im Logarithmus des Drucks",
+  "# nel logaritmo della pressione"
+ ],
+ "# stages, # % efficiency": [
+  "# Stufen, # % Wirkungsgrad",
+  "# stadi, rendimento # %"
+ ],
+ "# times the needed pressure": [
+  "das #-Fache des nötigen Drucks",
+  "# volte la pressione necessaria"
+ ],
+ ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. Reading time: about three minutes.": [
+  ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Lesezeit: etwa drei Minuten.",
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Tempo di lettura: circa tre minuti."
+ ],
+ "A mechanical compressor does the same work with one to three kilowatt-hours of electricity. The metal compressor only makes sense with heat that would otherwise be wasted.": [
+  "Ein mechanischer Verdichter macht dieselbe Arbeit mit ein bis drei Kilowattstunden Strom. Der Metallverdichter lohnt sich nur mit Wärme, die sonst verloren wäre.",
+  "Un compressore meccanico fa lo stesso lavoro con uno a tre kilowattora di elettricità. Il compressore a metalli ha senso solo con calore che altrimenti andrebbe perso."
+ ],
+ "All projects and case studies": [
+  "Alle Projekte und Fallstudien",
+  "Tutti i progetti e casi di studio"
+ ],
+ "All references": [
+  "Alle Quellen",
+  "Tutte le fonti"
+ ],
+ "All results in #D": [
+  "Alle Ergebnisse in #D",
+  "Tutti i risultati in #D"
+ ],
+ "Best outlet pressure, bar": [
+  "Bester Ausgangsdruck, bar",
+  "Migliore pressione in uscita, bar"
+ ],
+ "Best pair": [
+  "Bestes Paar",
+  "Coppia migliore"
+ ],
+ "By": [
+  "Von",
+  "Di"
+ ],
+ "Can waste heat compress hydrogen without moving parts?": [
+  "Kann Abwärme Wasserstoff ohne bewegte Teile verdichten?",
+  "Il calore di scarto può comprimere l'idrogeno senza parti in movimento?"
+ ],
+ "Charts": [
+  "Kurven",
+  "Grafici"
+ ],
+ "Choose the heat source and the pressure of the hydrogen you start with. The program shows the best pair.": [
+  "Wählen Sie die Wärmequelle und den Anfangsdruck des Wasserstoffs. Das Programm zeigt das beste Paar.",
+  "Scegliete la fonte di calore e la pressione iniziale dell'idrogeno. Il programma mostra la coppia migliore."
+ ],
+ "Code": [
+  "Code",
+  "Codice"
+ ],
+ "Driving pressure": [
+  "Treibender Druck",
+  "Pressione motrice"
+ ],
+ "Enthalpy and entropy of eleven alloys": [
+  "Enthalpie und Entropie von elf Legierungen",
+  "Entalpia ed entropia di undici leghe"
+ ],
+ "Every combination of the two sliders in one picture. Drag to turn it. The orange point shows your choice.": [
+  "Alle Kombinationen der beiden Regler in einem Bild. Zum Drehen ziehen. Der orange Punkt zeigt Ihre Wahl.",
+  "Tutte le combinazioni dei due cursori in un'immagine. Trascinate per ruotarla. Il punto arancione mostra la vostra scelta."
+ ],
+ "Feed pressure": [
+  "Eingangsdruck",
+  "Pressione in ingresso"
+ ],
+ "Feed pressure and cooling": [
+  "Eingangsdruck und Kühlung",
+  "Pressione in ingresso e raffreddamento"
+ ],
+ "From # bar to # bar with # °C": [
+  "Von # bar auf # bar mit # °C",
+  "Da # bar a # bar con # °C"
+ ],
+ "Gap between absorbing and releasing": [
+  "Abstand zwischen Aufnehmen und Abgeben",
+  "Differenza tra assorbimento e rilascio"
+ ],
+ "Good to know": [
+  "Hinweise",
+  "Note"
+ ],
+ "Guess first: can hot water at # °C compress hydrogen from # bar to more than # bar?": [
+  "Raten Sie zuerst: Kann heißes Wasser mit # °C Wasserstoff von # bar auf mehr als # bar verdichten?",
+  "Provate a indovinare: l'acqua calda a # °C può comprimere l'idrogeno da # bar a più di # bar?"
+ ],
+ "Heat capacity of the alloys": [
+  "Wärmekapazität der Legierungen",
+  "Capacità termica delle leghe"
+ ],
+ "Heat source": [
+  "Wärmequelle",
+  "Fonte di calore"
+ ],
+ "Heat source, °C": [
+  "Wärmequelle, °C",
+  "Fonte di calore, °C"
+ ],
+ "Input": [
+  "Eingabe",
+  "Dato"
+ ],
+ "Input values and where they come from": [
+  "Eingabewerte und ihre Quellen",
+  "Dati di ingresso e fonti"
+ ],
+ "It needs far more heat than a machine needs electricity": [
+  "Es braucht viel mehr Wärme, als eine Maschine Strom braucht",
+  "Serve molto più calore di quanta elettricità serva a una macchina"
+ ],
+ "Lesson with code": [
+  "Lektion mit Code (Englisch)",
+  "Lezione con codice (inglese)"
+ ],
+ "LinkedIn": [
+  "=",
+  "="
+ ],
+ "Mechanical compressor": [
+  "Mechanischer Verdichter",
+  "Compressore meccanico"
+ ],
+ "Mechanical: electricity": [
+  "Mechanisch: Strom",
+  "Meccanico: elettricità"
+ ],
+ "Metal hydrides: heat": [
+  "Metallhydride: Wärme",
+  "Idruri metallici: calore"
+ ],
+ "MmNi5": [
+  "=",
+  "="
+ ],
+ "Modi and Aguey-Zinsou (#), table #, after Sandrock (#)": [
+  "Modi und Aguey-Zinsou (#), Tabelle #, nach Sandrock (#)",
+  "Modi e Aguey-Zinsou (#), tabella #, da Sandrock (#)"
+ ],
+ "Outlet pressure, bar": [
+  "Ausgangsdruck, bar",
+  "Pressione in uscita, bar"
+ ],
+ "Paper": [
+  "Arbeitspapier (Englisch)",
+  "Articolo (inglese)"
+ ],
+ "Parts of this page": [
+  "Teile dieser Seite",
+  "Parti di questa pagina"
+ ],
+ "Play again": [
+  "Noch einmal",
+  "Ripeti"
+ ],
+ "Prices": [
+  "Preise",
+  "Prezzi"
+ ],
+ "Programs": [
+  "Programme",
+  "Programmi"
+ ],
+ "Rajat Kumar": [
+  "=",
+  "="
+ ],
+ "Release pressure, bar": [
+  "Abgabedruck, bar",
+  "Pressione di rilascio, bar"
+ ],
+ "ResearchGate": [
+  "=",
+  "="
+ ],
+ "Some metals soak up hydrogen like a sponge when they are cold and push it out at a much higher pressure when they are warm. Two such metals in a row make a compressor that runs on heat.": [
+  "Manche Metalle saugen kalt Wasserstoff auf wie ein Schwamm und geben ihn warm bei viel höherem Druck wieder ab. Zwei solche Metalle hintereinander ergeben einen Verdichter, der mit Wärme läuft.",
+  "Alcuni metalli da freddi assorbono idrogeno come una spugna e da caldi lo rilasciano a pressione molto più alta. Due di questi metalli in serie formano un compressore che funziona con il calore."
+ ],
+ "Source": [
+  "Quelle",
+  "Fonte"
+ ],
+ "Sources": [
+  "Quellen",
+  "Fonti"
+ ],
+ "Temperature of the heat source": [
+  "Temperatur der Wärmequelle",
+  "Temperatura della fonte di calore"
+ ],
+ "Temperature of the heat source, °C": [
+  "Temperatur der Wärmequelle, °C",
+  "Temperatura della fonte di calore, °C"
+ ],
+ "Temperature, °C": [
+  "Temperatur, °C",
+  "Temperatura, °C"
+ ],
+ "Text, figures and code: MIT licence.": [
+  "Text, Bilder und Code: MIT-Lizenz.",
+  "Testo, figure e codice: licenza MIT."
+ ],
+ "The program tests all # ordered pairs of eleven alloys at every temperature and keeps the best one. The step in the curve is a change of the best pair.": [
+  "Das Programm prüft bei jeder Temperatur alle # geordneten Paare aus elf Legierungen und behält das beste. Die Stufe in der Kurve ist ein Wechsel des besten Paares.",
+  "Il programma prova a ogni temperatura tutte le # coppie ordinate di undici leghe e tiene la migliore. Il gradino nella curva è un cambio della coppia migliore."
+ ],
+ "The study covers equilibrium only. Speed, heat transfer, ageing, poisoning and the price of the alloys are missing. An error of # % in the alloy data moves the # °C result between # and # bar.": [
+  "Die Studie betrachtet nur das Gleichgewicht. Geschwindigkeit, Wärmeübergang, Alterung, Vergiftung und der Preis der Legierungen fehlen. Ein Fehler von # % in den Legierungsdaten verschiebt das Ergebnis bei # °C zwischen # und # bar.",
+  "Lo studio considera solo l'equilibrio. Mancano velocità, scambio di calore, invecchiamento, avvelenamento e prezzo delle leghe. Un errore del # % nei dati delle leghe sposta il risultato a # °C tra # e # bar."
+ ],
+ "This is an independent working paper. It is not peer reviewed and not a publication of the university.": [
+  "Dies ist ein eigenständiges Arbeitspapier. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität.",
+  "Questo è un documento di lavoro indipendente. Non ha avuto una revisione tra pari e non è una pubblicazione dell'università."
+ ],
+ "TiFe": [
+  "=",
+  "="
+ ],
+ "TiFe releases hydrogen at # bar when it has # °C and at # bar at # °C. MmNi5 reaches higher pressures, but it only absorbs hydrogen that is already compressed. That is why the two work in a row. Each step on the axis is ten times the one before.": [
+  "TiFe gibt Wasserstoff bei # bar ab, wenn es # °C hat, und bei # bar bei # °C. MmNi5 erreicht höhere Drücke, nimmt aber nur Wasserstoff auf, der schon verdichtet ist. Darum arbeiten die beiden hintereinander. Jeder Schritt auf der Achse ist zehnmal so groß wie der vorherige.",
+  "TiFe rilascia idrogeno a # bar quando ha # °C e a # bar a # °C. MmNi5 raggiunge pressioni più alte, ma assorbe solo idrogeno già compresso. Per questo i due lavorano in serie. Ogni passo sull'asse vale dieci volte il precedente."
+ ],
+ "Try it": [
+  "Testen",
+  "Provate"
+ ],
+ "Try it yourself": [
+  "Probieren Sie es aus",
+  "Provate voi"
+ ],
+ "Turn once": [
+  "Einmal drehen",
+  "Ruota una volta"
+ ],
+ "Usable capacity": [
+  "Nutzbare Kapazität",
+  "Capacità utile"
+ ],
+ "Value": [
+  "Wert",
+  "Valore"
+ ],
+ "Warm metal pushes hydrogen out": [
+  "Warmes Metall drückt Wasserstoff heraus",
+  "Il metallo caldo spinge fuori l'idrogeno"
+ ],
+ "What the model leaves out": [
+  "Was im Modell fehlt",
+  "Che cosa manca nel modello"
+ ],
+ "Yes, on paper to # bar with TiFe and MmNi5. It needs about # kWh of heat per kilogram.": [
+  "Ja, auf dem Papier bis # bar mit TiFe und MmNi5. Das braucht etwa # kWh Wärme pro Kilogramm.",
+  "Sì, sulla carta fino a # bar con TiFe e MmNi5. Servono circa # kWh di calore per chilogrammo."
+ ],
+ "bar": [
+  "=",
+  "="
+ ],
+ "kWh per kg of hydrogen": [
+  "kWh pro kg Wasserstoff",
+  "kWh per kg di idrogeno"
+ ],
+ "listed in python/model.py": [
+  "aufgelistet in python/model.py",
+  "elencate in python/model.py"
+ ],
+ "own assumption": [
+  "eigene Annahme",
+  "ipotesi propria"
+ ]
+}

@@ -1,5 +1,6 @@
 """Turns a study into one animated reading page (docs/index.html), an input list (INPUTS.md) and one Excel export."""
 import json
+import translate
 from pathlib import Path
 import pandas as pd
 HERE = Path(__file__).resolve().parent.parent
@@ -71,7 +72,7 @@ def build(s):
 <p><a href="{blob}paper/paper.pdf">Paper</a> · <a href="{blob}LESSON.md">Lesson with code</a> · <a href="https://github.com/errajat060/{s["repo"]}">Code</a> · <a href="{blob}README.md#thanks-to-the-authors-this-work-relies-on">All references</a> · <a href="https://errajat060.github.io/energy-modelling-projects/">All projects and case studies</a> · <a href="https://www.linkedin.com/in/rajat-k-914028201/">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Rajat-Kumar-88">ResearchGate</a></p><small>Text, figures and code: MIT licence.</small></section>
 </main><script>const S={data};
 {JS}</script></body></html>'''
-    (HERE/'docs').mkdir(exist_ok=True); (HERE/'docs/index.html').write_text(html, encoding='utf-8')
+    (HERE/'docs').mkdir(exist_ok=True); translate.write(html, s["repo"], HERE/'docs')
     md = lambda t: f'[{t[0]}]({t[1]})' if isinstance(t, tuple) else t; plain = lambda t: t.replace('<sub>', '').replace('</sub>', '')
     (HERE/'INPUTS.md').write_text('# Input values and where they come from\n\nThe values stand in [python/model.py](python/model.py). "Own assumption" means that I chose the value and no source proves it.\n\n| Input | Value | Source |\n|---|---|---|\n' + ''.join(f'| {plain(a)} | {plain(b)} | {md(c)} |\n' for a, b, c in s['inputs']) + '\nAll references of the study are in the [README](README.md#thanks-to-the-authors-this-work-relies-on) and in the [paper](paper/paper.pdf).\n', encoding='utf-8')
     export(); print('docs/index.html', round(len(html)/1e3), 'kB, INPUTS.md, results/all_results.xlsx')

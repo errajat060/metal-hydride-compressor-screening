@@ -8,6 +8,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-metal-hydride-compressor-screening)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**Read this study on one page:** [English](https://errajat060.github.io/metal-hydride-compressor-screening/) · [Deutsch](https://errajat060.github.io/metal-hydride-compressor-screening/de/) · [Italiano](https://errajat060.github.io/metal-hydride-compressor-screening/it/). The page can also read itself aloud.
+
 **Solver check:** on 31 December 2026 I solved `gams/model.gms` again with CPLEX, HiGHS and CBC. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)
 
 [![Tests](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml)
