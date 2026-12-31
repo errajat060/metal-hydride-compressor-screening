@@ -5,33 +5,41 @@
  ],
  "# J/(kg K)": [
   "=",
+  "=",
   "="
  ],
  "# bar with Ti-Zr-V-Fe-Cr-Mn and MmNi5": [
   "# bar mit Ti-Zr-V-Fe-Cr-Mn und MmNi5",
-  "# bar con Ti-Zr-V-Fe-Cr-Mn e MmNi5"
+  "# bar con Ti-Zr-V-Fe-Cr-Mn e MmNi5",
+  "# ਬਾਰ, Ti-Zr-V-Fe-Cr-Mn ਤੇ MmNi5 ਨਾਲ"
  ],
  "# bar with TiFe and MmNi5": [
   "# bar mit TiFe und MmNi5",
-  "# bar con TiFe e MmNi5"
+  "# bar con TiFe e MmNi5",
+  "# ਬਾਰ, TiFe ਤੇ MmNi5 ਨਾਲ"
  ],
  "# bar with TiFe and Ti-Zr-V-Fe-Cr-Mn": [
   "# bar mit TiFe und Ti-Zr-V-Fe-Cr-Mn",
-  "# bar con TiFe e Ti-Zr-V-Fe-Cr-Mn"
+  "# bar con TiFe e Ti-Zr-V-Fe-Cr-Mn",
+  "# ਬਾਰ, TiFe ਤੇ Ti-Zr-V-Fe-Cr-Mn ਨਾਲ"
  ],
  "# bar with TiFe and TiMn1.#": [
   "# bar mit TiFe und TiMn1.#",
-  "# bar con TiFe e TiMn1.#"
+  "# bar con TiFe e TiMn1.#",
+  "# ਬਾਰ, TiFe ਤੇ TiMn1.# ਨਾਲ"
  ],
  "# bar with TiMn1.# and MmNi5": [
   "# bar mit TiMn1.# und MmNi5",
-  "# bar con TiMn1.# e MmNi5"
+  "# bar con TiMn1.# e MmNi5",
+  "# ਬਾਰ, TiMn1.# ਤੇ MmNi5 ਨਾਲ"
  ],
  "# bar with TiMn1.# and Ti-Zr-V-Fe-Cr-Mn": [
   "# bar mit TiMn1.# und Ti-Zr-V-Fe-Cr-Mn",
-  "# bar con TiMn1.# e Ti-Zr-V-Fe-Cr-Mn"
+  "# bar con TiMn1.# e Ti-Zr-V-Fe-Cr-Mn",
+  "# ਬਾਰ, TiMn1.# ਤੇ Ti-Zr-V-Fe-Cr-Mn ਨਾਲ"
  ],
  "# bar, # °C": [
+  "=",
   "=",
   "="
  ],
@@ -49,51 +57,63 @@
  ],
  ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. Reading time: about three minutes.": [
   ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Lesezeit: etwa drei Minuten.",
-  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Tempo di lettura: circa tre minuti."
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Tempo di lettura: circa tre minuti.",
+  ", ਪਾਵਰ ਇੰਜੀਨੀਅਰਿੰਗ ’ਚ ਮਾਸਟਰ ਦੀ ਪੜ੍ਹਾਈ, BTU Cottbus-Senftenberg। ਪੜ੍ਹਨ ਦਾ ਸਮਾਂ: ਕਰੀਬ ਤਿੰਨ ਮਿੰਟ।"
  ],
  "A mechanical compressor does the same work with one to three kilowatt-hours of electricity. The metal compressor only makes sense with heat that would otherwise be wasted.": [
   "Ein mechanischer Verdichter macht dieselbe Arbeit mit ein bis drei Kilowattstunden Strom. Der Metallverdichter lohnt sich nur mit Wärme, die sonst verloren wäre.",
-  "Un compressore meccanico fa lo stesso lavoro con uno a tre kilowattora di elettricità. Il compressore a metalli ha senso solo con calore che altrimenti andrebbe perso."
+  "Un compressore meccanico fa lo stesso lavoro con uno a tre kilowattora di elettricità. Il compressore a metalli ha senso solo con calore che altrimenti andrebbe perso.",
+  "ਆਮ ਕੰਪ੍ਰੈਸਰ ਇਹੀ ਕੰਮ ਇੱਕ ਤੋਂ ਤਿੰਨ ਯੂਨਿਟ ਬਿਜਲੀ ਨਾਲ ਕਰਦਾ ਆ। ਧਾਤ ਵਾਲਾ ਕੰਪ੍ਰੈਸਰ ਤਾਂ ਹੀ ਠੀਕ ਆ ਜੇ ਗਰਮੀ ਉਂਝ ਵੀ ਬੇਕਾਰ ਜਾ ਰਹੀ ਹੋਵੇ।"
  ],
  "All projects and case studies": [
   "Alle Projekte und Fallstudien",
-  "Tutti i progetti e casi di studio"
+  "Tutti i progetti e casi di studio",
+  "ਸਾਰੇ ਪ੍ਰੋਜੈਕਟ ਪੰਜਾਬੀ ’ਚ"
  ],
  "All references": [
   "Alle Quellen",
-  "Tutte le fonti"
+  "Tutte le fonti",
+  "ਸਾਰੇ ਸਰੋਤ"
  ],
  "All results in #D": [
   "Alle Ergebnisse in #D",
-  "Tutti i risultati in #D"
+  "Tutti i risultati in #D",
+  "ਸਾਰੇ ਨਤੀਜੇ #D ਤਸਵੀਰ ’ਚ"
  ],
  "Best outlet pressure, bar": [
   "Bester Ausgangsdruck, bar",
-  "Migliore pressione in uscita, bar"
+  "Migliore pressione in uscita, bar",
+  "ਸਭ ਤੋਂ ਵੱਧ ਦਬਾਅ, ਬਾਰ"
  ],
  "Best pair": [
   "Bestes Paar",
-  "Coppia migliore"
+  "Coppia migliore",
+  "ਸਭ ਤੋਂ ਵਧੀਆ ਜੋੜਾ"
  ],
  "By": [
   "Von",
-  "Di"
+  "Di",
+  "ਲੇਖਕ:"
  ],
  "Can waste heat compress hydrogen without moving parts?": [
   "Kann Abwärme Wasserstoff ohne bewegte Teile verdichten?",
-  "Il calore di scarto può comprimere l'idrogeno senza parti in movimento?"
+  "Il calore di scarto può comprimere l'idrogeno senza parti in movimento?",
+  "ਕੀ ਵਾਧੂ ਗਰਮੀ ਬਿਨਾਂ ਮਸ਼ੀਨ ਦੇ ਗੈਸ ਦਾ ਦਬਾਅ ਵਧਾ ਸਕਦੀ ਆ?"
  ],
  "Charts": [
   "Kurven",
-  "Grafici"
+  "Grafici",
+  "ਤਸਵੀਰਾਂ"
  ],
  "Choose the heat source and the pressure of the hydrogen you start with. The program shows the best pair.": [
   "Wählen Sie die Wärmequelle und den Anfangsdruck des Wasserstoffs. Das Programm zeigt das beste Paar.",
-  "Scegliete la fonte di calore e la pressione iniziale dell'idrogeno. Il programma mostra la coppia migliore."
+  "Scegliete la fonte di calore e la pressione iniziale dell'idrogeno. Il programma mostra la coppia migliore.",
+  "ਗਰਮੀ ਤੇ ਸ਼ੁਰੂ ਦਾ ਦਬਾਅ ਚੁਣੋ। ਕੰਪਿਊਟਰ ਸਭ ਤੋਂ ਵਧੀਆ ਜੋੜਾ ਦਿਖਾਉਂਦਾ ਆ।"
  ],
  "Code": [
   "Code",
-  "Codice"
+  "Codice",
+  "ਕੋਡ"
  ],
  "Driving pressure": [
   "Treibender Druck",
@@ -105,19 +125,23 @@
  ],
  "Every combination of the two sliders in one picture. Drag to turn it. The orange point shows your choice.": [
   "Alle Kombinationen der beiden Regler in einem Bild. Zum Drehen ziehen. Der orange Punkt zeigt Ihre Wahl.",
-  "Tutte le combinazioni dei due cursori in un'immagine. Trascinate per ruotarla. Il punto arancione mostra la vostra scelta."
+  "Tutte le combinazioni dei due cursori in un'immagine. Trascinate per ruotarla. Il punto arancione mostra la vostra scelta.",
+  "ਦੋਵਾਂ ਬਟਨਾਂ ਦੇ ਸਾਰੇ ਨਤੀਜੇ ਇੱਕ ਤਸਵੀਰ ’ਚ। ਘੁਮਾਉਣ ਲਈ ਉਂਗਲ ਨਾਲ ਖਿੱਚੋ। ਸੰਤਰੀ ਬਿੰਦੂ ਤੁਹਾਡੀ ਚੋਣ ਆ।"
  ],
  "Feed pressure": [
   "Eingangsdruck",
-  "Pressione in ingresso"
+  "Pressione in ingresso",
+  "ਸ਼ੁਰੂ ਦਾ ਦਬਾਅ"
  ],
  "Feed pressure and cooling": [
   "Eingangsdruck und Kühlung",
-  "Pressione in ingresso e raffreddamento"
+  "Pressione in ingresso e raffreddamento",
+  "ਸ਼ੁਰੂ ਦਾ ਦਬਾਅ"
  ],
  "From # bar to # bar with # °C": [
   "Von # bar auf # bar mit # °C",
-  "Da # bar a # bar con # °C"
+  "Da # bar a # bar con # °C",
+  "# ਬਾਰ ਤੋਂ # ਬਾਰ ਤੱਕ, # °C ਗਰਮੀ ਨਾਲ"
  ],
  "Gap between absorbing and releasing": [
   "Abstand zwischen Aufnehmen und Abgeben",
@@ -125,11 +149,13 @@
  ],
  "Good to know": [
   "Hinweise",
-  "Note"
+  "Note",
+  "ਯਾਦ ਰੱਖੋ"
  ],
  "Guess first: can hot water at # °C compress hydrogen from # bar to more than # bar?": [
   "Raten Sie zuerst: Kann heißes Wasser mit # °C Wasserstoff von # bar auf mehr als # bar verdichten?",
-  "Provate a indovinare: l'acqua calda a # °C può comprimere l'idrogeno da # bar a più di # bar?"
+  "Provate a indovinare: l'acqua calda a # °C può comprimere l'idrogeno da # bar a più di # bar?",
+  "ਪਹਿਲਾਂ ਸੋਚੋ: ਕੀ # °C ਦਾ ਗਰਮ ਪਾਣੀ ਹਾਈਡ੍ਰੋਜਨ ਦਾ ਦਬਾਅ # ਬਾਰ ਤੋਂ # ਬਾਰ ਤੋਂ ਵੀ ਉੱਪਰ ਲਿਜਾ ਸਕਦਾ ਆ?"
  ],
  "Heat capacity of the alloys": [
   "Wärmekapazität der Legierungen",
@@ -137,11 +163,13 @@
  ],
  "Heat source": [
   "Wärmequelle",
-  "Fonte di calore"
+  "Fonte di calore",
+  "ਗਰਮੀ ਦਾ ਤਾਪਮਾਨ"
  ],
  "Heat source, °C": [
   "Wärmequelle, °C",
-  "Fonte di calore, °C"
+  "Fonte di calore, °C",
+  "ਗਰਮੀ, °C"
  ],
  "Input": [
   "Eingabe",
@@ -153,13 +181,16 @@
  ],
  "It needs far more heat than a machine needs electricity": [
   "Es braucht viel mehr Wärme, als eine Maschine Strom braucht",
-  "Serve molto più calore di quanta elettricità serva a una macchina"
+  "Serve molto più calore di quanta elettricità serva a una macchina",
+  "ਇਸ ਨੂੰ ਗਰਮੀ ਬਹੁਤ ਜ਼ਿਆਦਾ ਚਾਹੀਦੀ ਆ"
  ],
  "Lesson with code": [
   "Lektion mit Code (Englisch)",
-  "Lezione con codice (inglese)"
+  "Lezione con codice (inglese)",
+  "ਕੋਡ ਨਾਲ ਪਾਠ"
  ],
  "LinkedIn": [
+  "=",
   "=",
   "="
  ],
@@ -169,13 +200,16 @@
  ],
  "Mechanical: electricity": [
   "Mechanisch: Strom",
-  "Meccanico: elettricità"
+  "Meccanico: elettricità",
+  "ਆਮ ਕੰਪ੍ਰੈਸਰ: ਬਿਜਲੀ"
  ],
  "Metal hydrides: heat": [
   "Metallhydride: Wärme",
-  "Idruri metallici: calore"
+  "Idruri metallici: calore",
+  "ਧਾਤ ਵਾਲਾ: ਗਰਮੀ"
  ],
  "MmNi5": [
+  "=",
   "=",
   "="
  ],
@@ -185,43 +219,53 @@
  ],
  "Outlet pressure, bar": [
   "Ausgangsdruck, bar",
-  "Pressione in uscita, bar"
+  "Pressione in uscita, bar",
+  "ਬਾਹਰ ਦਾ ਦਬਾਅ, ਬਾਰ"
  ],
  "Paper": [
   "Arbeitspapier (Englisch)",
-  "Articolo (inglese)"
+  "Articolo (inglese)",
+  "ਪੇਪਰ"
  ],
  "Parts of this page": [
   "Teile dieser Seite",
-  "Parti di questa pagina"
+  "Parti di questa pagina",
+  "ਇਸ ਸਫ਼ੇ ਦੇ ਹਿੱਸੇ"
  ],
  "Play again": [
   "Noch einmal",
-  "Ripeti"
+  "Ripeti",
+  "ਫਿਰ ਚਲਾਓ"
  ],
  "Prices": [
   "Preise",
-  "Prezzi"
+  "Prezzi",
+  "ਭਾਅ"
  ],
  "Programs": [
   "Programme",
-  "Programmi"
+  "Programmi",
+  "ਪ੍ਰੋਗਰਾਮ"
  ],
  "Rajat Kumar": [
   "=",
-  "="
+  "=",
+  "ਰਜੱਤ ਕੁਮਾਰ"
  ],
  "Release pressure, bar": [
   "Abgabedruck, bar",
-  "Pressione di rilascio, bar"
+  "Pressione di rilascio, bar",
+  "ਛੱਡਣ ਦਾ ਦਬਾਅ, ਬਾਰ"
  ],
  "ResearchGate": [
+  "=",
   "=",
   "="
  ],
  "Some metals soak up hydrogen like a sponge when they are cold and push it out at a much higher pressure when they are warm. Two such metals in a row make a compressor that runs on heat.": [
   "Manche Metalle saugen kalt Wasserstoff auf wie ein Schwamm und geben ihn warm bei viel höherem Druck wieder ab. Zwei solche Metalle hintereinander ergeben einen Verdichter, der mit Wärme läuft.",
-  "Alcuni metalli da freddi assorbono idrogeno come una spugna e da caldi lo rilasciano a pressione molto più alta. Due di questi metalli in serie formano un compressore che funziona con il calore."
+  "Alcuni metalli da freddi assorbono idrogeno come una spugna e da caldi lo rilasciano a pressione molto più alta. Due di questi metalli in serie formano un compressore che funziona con il calore.",
+  "ਕੁਝ ਧਾਤਾਂ ਠੰਢੀਆਂ ਹੋਣ ’ਤੇ ਹਾਈਡ੍ਰੋਜਨ ਨੂੰ ਸਪੰਜ ਵਾਂਗ ਸੋਖਦੀਆਂ ਨੇ, ਤੇ ਗਰਮ ਹੋਣ ’ਤੇ ਬਹੁਤ ਵੱਧ ਦਬਾਅ ਨਾਲ ਬਾਹਰ ਕੱਢਦੀਆਂ ਨੇ। ਅਜਿਹੀਆਂ ਦੋ ਧਾਤਾਂ ਮਿਲ ਕੇ ਗਰਮੀ ਨਾਲ ਚੱਲਣ ਵਾਲਾ ਕੰਪ੍ਰੈਸਰ ਬਣਦੀਆਂ ਨੇ।"
  ],
  "Source": [
   "Quelle",
@@ -229,55 +273,68 @@
  ],
  "Sources": [
   "Quellen",
-  "Fonti"
+  "Fonti",
+  "ਸਰੋਤ"
  ],
  "Temperature of the heat source": [
   "Temperatur der Wärmequelle",
-  "Temperatura della fonte di calore"
+  "Temperatura della fonte di calore",
+  "ਗਰਮੀ ਦਾ ਤਾਪਮਾਨ"
  ],
  "Temperature of the heat source, °C": [
   "Temperatur der Wärmequelle, °C",
-  "Temperatura della fonte di calore, °C"
+  "Temperatura della fonte di calore, °C",
+  "ਗਰਮੀ ਦਾ ਤਾਪਮਾਨ, °C"
  ],
  "Temperature, °C": [
   "Temperatur, °C",
-  "Temperatura, °C"
+  "Temperatura, °C",
+  "ਤਾਪਮਾਨ, °C"
  ],
  "Text, figures and code: MIT licence.": [
   "Text, Bilder und Code: MIT-Lizenz.",
-  "Testo, figure e codice: licenza MIT."
+  "Testo, figure e codice: licenza MIT.",
+  "ਲਿਖਤ, ਤਸਵੀਰਾਂ ਤੇ ਕੋਡ: MIT ਲਾਇਸੈਂਸ।"
  ],
  "The program tests all # ordered pairs of eleven alloys at every temperature and keeps the best one. The step in the curve is a change of the best pair.": [
   "Das Programm prüft bei jeder Temperatur alle # geordneten Paare aus elf Legierungen und behält das beste. Die Stufe in der Kurve ist ein Wechsel des besten Paares.",
-  "Il programma prova a ogni temperatura tutte le # coppie ordinate di undici leghe e tiene la migliore. Il gradino nella curva è un cambio della coppia migliore."
+  "Il programma prova a ogni temperatura tutte le # coppie ordinate di undici leghe e tiene la migliore. Il gradino nella curva è un cambio della coppia migliore.",
+  "ਕੰਪਿਊਟਰ ਗਿਆਰਾਂ ਧਾਤਾਂ ਦੇ ਸਾਰੇ # ਜੋੜੇ ਹਰ ਤਾਪਮਾਨ ’ਤੇ ਪਰਖਦਾ ਆ ਤੇ ਸਭ ਤੋਂ ਵਧੀਆ ਰੱਖਦਾ ਆ। ਜਿੱਥੇ ਲਕੀਰ ਛਾਲ ਮਾਰਦੀ ਆ, ਉੱਥੇ ਵਧੀਆ ਜੋੜਾ ਬਦਲ ਜਾਂਦਾ ਆ।"
  ],
  "The study covers equilibrium only. Speed, heat transfer, ageing, poisoning and the price of the alloys are missing. An error of # % in the alloy data moves the # °C result between # and # bar.": [
   "Die Studie betrachtet nur das Gleichgewicht. Geschwindigkeit, Wärmeübergang, Alterung, Vergiftung und der Preis der Legierungen fehlen. Ein Fehler von # % in den Legierungsdaten verschiebt das Ergebnis bei # °C zwischen # und # bar.",
-  "Lo studio considera solo l'equilibrio. Mancano velocità, scambio di calore, invecchiamento, avvelenamento e prezzo delle leghe. Un errore del # % nei dati delle leghe sposta il risultato a # °C tra # e # bar."
+  "Lo studio considera solo l'equilibrio. Mancano velocità, scambio di calore, invecchiamento, avvelenamento e prezzo delle leghe. Un errore del # % nei dati delle leghe sposta il risultato a # °C tra # e # bar.",
+  "ਇਹ ਹਿਸਾਬ ਸਿਰਫ਼ ਟਿਕੀ ਹੋਈ ਹਾਲਤ ਦਾ ਆ। ਰਫ਼ਤਾਰ, ਗਰਮੀ ਦਾ ਆਉਣਾ-ਜਾਣਾ, ਧਾਤ ਦਾ ਪੁਰਾਣਾ ਜਾਂ ਖ਼ਰਾਬ ਹੋਣਾ ਤੇ ਕੀਮਤ ਇਸ ’ਚ ਨਹੀਂ। ਧਾਤ ਦੇ ਅੰਕੜਿਆਂ ’ਚ # % ਗ਼ਲਤੀ ਹੋਵੇ ਤਾਂ # °C ਵਾਲਾ ਨਤੀਜਾ # ਤੋਂ # ਬਾਰ ਵਿਚਾਲੇ ਬਦਲਦਾ ਆ।"
  ],
  "This is an independent working paper. It is not peer reviewed and not a publication of the university.": [
   "Dies ist ein eigenständiges Arbeitspapier. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität.",
-  "Questo è un documento di lavoro indipendente. Non ha avuto una revisione tra pari e non è una pubblicazione dell'università."
+  "Questo è un documento di lavoro indipendente. Non ha avuto una revisione tra pari e non è una pubblicazione dell'università.",
+  "ਇਹ ਮੇਰਾ ਆਪਣਾ ਕੰਮ ਆ। ਕਿਸੇ ਮਾਹਿਰ ਨੇ ਇਸ ਦੀ ਪਰਖ ਨਹੀਂ ਕੀਤੀ, ਤੇ ਇਹ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਪ੍ਰਕਾਸ਼ਨ ਨਹੀਂ ਆ।"
  ],
  "TiFe": [
+  "=",
   "=",
   "="
  ],
  "TiFe releases hydrogen at # bar when it has # °C and at # bar at # °C. MmNi5 reaches higher pressures, but it only absorbs hydrogen that is already compressed. That is why the two work in a row. Each step on the axis is ten times the one before.": [
   "TiFe gibt Wasserstoff bei # bar ab, wenn es # °C hat, und bei # bar bei # °C. MmNi5 erreicht höhere Drücke, nimmt aber nur Wasserstoff auf, der schon verdichtet ist. Darum arbeiten die beiden hintereinander. Jeder Schritt auf der Achse ist zehnmal so groß wie der vorherige.",
-  "TiFe rilascia idrogeno a # bar quando ha # °C e a # bar a # °C. MmNi5 raggiunge pressioni più alte, ma assorbe solo idrogeno già compresso. Per questo i due lavorano in serie. Ogni passo sull'asse vale dieci volte il precedente."
+  "TiFe rilascia idrogeno a # bar quando ha # °C e a # bar a # °C. MmNi5 raggiunge pressioni più alte, ma assorbe solo idrogeno già compresso. Per questo i due lavorano in serie. Ogni passo sull'asse vale dieci volte il precedente.",
+  "TiFe ਧਾਤ # ਬਾਰ ’ਤੇ ਹਾਈਡ੍ਰੋਜਨ ਛੱਡਦੀ ਆ ਜਦੋਂ ਤਾਪਮਾਨ # °C ਹੋਵੇ, ਤੇ # ਬਾਰ ’ਤੇ ਜਦੋਂ # °C ਹੋਵੇ। MmNi5 ਵੱਧ ਦਬਾਅ ਤੱਕ ਜਾਂਦੀ ਆ, ਪਰ ਸਿਰਫ਼ ਪਹਿਲਾਂ ਤੋਂ ਦੱਬੀ ਹੋਈ ਹਾਈਡ੍ਰੋਜਨ ਸੋਖਦੀ ਆ। ਇਸ ਲਈ ਦੋਵੇਂ ਇੱਕ ਦੂਜੀ ਦੇ ਪਿੱਛੇ ਕੰਮ ਕਰਦੀਆਂ ਨੇ। ਤਸਵੀਰ ’ਚ ਹਰ ਕਦਮ ਪਿਛਲੇ ਨਾਲੋਂ ਦਸ ਗੁਣਾ ਆ।"
  ],
  "Try it": [
   "Testen",
-  "Provate"
+  "Provate",
+  "ਅਜ਼ਮਾਓ"
  ],
  "Try it yourself": [
   "Probieren Sie es aus",
-  "Provate voi"
+  "Provate voi",
+  "ਆਪ ਅਜ਼ਮਾਓ"
  ],
  "Turn once": [
   "Einmal drehen",
-  "Ruota una volta"
+  "Ruota una volta",
+  "ਇੱਕ ਵਾਰ ਘੁਮਾਓ"
  ],
  "Usable capacity": [
   "Nutzbare Kapazität",
@@ -289,23 +346,28 @@
  ],
  "Warm metal pushes hydrogen out": [
   "Warmes Metall drückt Wasserstoff heraus",
-  "Il metallo caldo spinge fuori l'idrogeno"
+  "Il metallo caldo spinge fuori l'idrogeno",
+  "ਗਰਮ ਧਾਤ ਹਾਈਡ੍ਰੋਜਨ ਨੂੰ ਬਾਹਰ ਧੱਕਦੀ ਆ"
  ],
  "What the model leaves out": [
   "Was im Modell fehlt",
-  "Che cosa manca nel modello"
+  "Che cosa manca nel modello",
+  "ਇਸ ਹਿਸਾਬ ’ਚ ਕੀ ਨਹੀਂ ਆ"
  ],
  "Yes, on paper to # bar with TiFe and MmNi5. It needs about # kWh of heat per kilogram.": [
   "Ja, auf dem Papier bis # bar mit TiFe und MmNi5. Das braucht etwa # kWh Wärme pro Kilogramm.",
-  "Sì, sulla carta fino a # bar con TiFe e MmNi5. Servono circa # kWh di calore per chilogrammo."
+  "Sì, sulla carta fino a # bar con TiFe e MmNi5. Servono circa # kWh di calore per chilogrammo.",
+  "ਹਾਂ, ਕਾਗਜ਼ ’ਤੇ # ਬਾਰ ਤੱਕ, TiFe ਤੇ MmNi5 ਨਾਂ ਦੀਆਂ ਧਾਤਾਂ ਨਾਲ। ਇੱਕ ਕਿਲੋ ਲਈ ਕਰੀਬ # ਯੂਨਿਟ ਗਰਮੀ ਲੱਗਦੀ ਆ।"
  ],
  "bar": [
+  "=",
   "=",
   "="
  ],
  "kWh per kg of hydrogen": [
   "kWh pro kg Wasserstoff",
-  "kWh per kg di idrogeno"
+  "kWh per kg di idrogeno",
+  "ਇੱਕ ਕਿਲੋ ਹਾਈਡ੍ਰੋਜਨ ਲਈ ਯੂਨਿਟ"
  ],
  "listed in python/model.py": [
   "aufgelistet in python/model.py",
