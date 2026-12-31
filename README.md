@@ -6,7 +6,9 @@
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-metal-hydride-compressor-screening"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/metal-hydride-compressor-screening.svg" width="560" alt="Moving drawing. Cold metal powder takes hydrogen in at 10 bar. Heat of 100 °C drives the hydrogen out again. It leaves at up to 122 bar on paper, without a piston. The project uses two such stages."></a>
 
-**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-metal-hydride-compressor-screening)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-metal-hydride-compressor-screening)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
+
+**Solver check:** on 31 December 2026 I solved `gams/model.gms` again with CPLEX, HiGHS and CBC. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)
 
 [![Tests](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/metal-hydride-compressor-screening/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
