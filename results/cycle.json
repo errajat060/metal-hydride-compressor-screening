@@ -1,0 +1,282 @@
+[
+ {
+  "bed": "plain",
+  "minutes": 5,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.04813296778021947,
+  "kg_per_h": 0.2887978066813168,
+  "g_per_h_per_kg_alloy": 4.125682952590241,
+  "kWh_per_kg": 21.65382202032396,
+  "taken_kg": 0.04813293466762003
+ },
+ {
+  "bed": "plain",
+  "minutes": 10,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.12361108573093893,
+  "kg_per_h": 0.3708332571928168,
+  "g_per_h_per_kg_alloy": 5.297617959897383,
+  "kWh_per_kg": 12.85225699016561,
+  "taken_kg": 0.12361091437166527
+ },
+ {
+  "bed": "plain",
+  "minutes": 15,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.19536744989332666,
+  "kg_per_h": 0.3907348997866533,
+  "g_per_h_per_kg_alloy": 5.581927139809333,
+  "kWh_per_kg": 10.68911801315142,
+  "taken_kg": 0.19536741201242513
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.2612956354367397,
+  "kg_per_h": 0.3919434531551096,
+  "g_per_h_per_kg_alloy": 5.599192187930137,
+  "kWh_per_kg": 9.733785633210758,
+  "taken_kg": 0.26129563326696204
+ },
+ {
+  "bed": "plain",
+  "minutes": 30,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.36203676418715824,
+  "kg_per_h": 0.36203676418715824,
+  "g_per_h_per_kg_alloy": 5.171953774102261,
+  "kWh_per_kg": 8.981527581632783,
+  "taken_kg": 0.362036826235538
+ },
+ {
+  "bed": "plain",
+  "minutes": 45,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.4078925164780083,
+  "kg_per_h": 0.2719283443186722,
+  "g_per_h_per_kg_alloy": 3.8846906331238884,
+  "kWh_per_kg": 8.822795970116907,
+  "taken_kg": 0.4078938122295721
+ },
+ {
+  "bed": "plain",
+  "minutes": 60,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.4106040683603682,
+  "kg_per_h": 0.2053020341801841,
+  "g_per_h_per_kg_alloy": 2.9328862025740587,
+  "kWh_per_kg": 8.817107803262678,
+  "taken_kg": 0.41060637451762805
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 50,
+  "kg_per_cycle": 0.2636303494605561,
+  "kg_per_h": 0.3954455241908341,
+  "g_per_h_per_kg_alloy": 5.649221774154773,
+  "kWh_per_kg": 9.604493821525425,
+  "taken_kg": 0.26363033280804515
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 60,
+  "kg_per_cycle": 0.26278249605337445,
+  "kg_per_h": 0.39417374408006167,
+  "g_per_h_per_kg_alloy": 5.631053486858025,
+  "kWh_per_kg": 9.648374257487198,
+  "taken_kg": 0.26278235926931615
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 70,
+  "kg_per_cycle": 0.2620162848069798,
+  "kg_per_h": 0.3930244272104697,
+  "g_per_h_per_kg_alloy": 5.6146346744352815,
+  "kWh_per_kg": 9.691399502578669,
+  "taken_kg": 0.2620170511394
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 90,
+  "kg_per_cycle": 0.2605936470001087,
+  "kg_per_h": 0.390890470500163,
+  "g_per_h_per_kg_alloy": 5.584149578573758,
+  "kWh_per_kg": 9.775423886005711,
+  "taken_kg": 0.26059365883096675
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 100,
+  "kg_per_cycle": 0.2591513305753268,
+  "kg_per_h": 0.3887269958629902,
+  "g_per_h_per_kg_alloy": 5.553242798042717,
+  "kWh_per_kg": 9.805196239902426,
+  "taken_kg": 0.259151378495464
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 110,
+  "kg_per_cycle": 0.2025388389503373,
+  "kg_per_h": 0.30380825842550596,
+  "g_per_h_per_kg_alloy": 4.340117977507228,
+  "kWh_per_kg": 10.766802459685223,
+  "taken_kg": 0.20254744592651663
+ },
+ {
+  "bed": "plain",
+  "minutes": 20,
+  "outlet_bar": 120,
+  "kg_per_cycle": 0.03032900165108121,
+  "kg_per_h": 0.04549350247662182,
+  "g_per_h_per_kg_alloy": 0.6499071782374546,
+  "kWh_per_kg": 35.36047718639402,
+  "taken_kg": 0.030328982714929453
+ },
+ {
+  "bed": "graphite",
+  "minutes": 5,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.10314307197462957,
+  "kg_per_h": 0.6188584318477774,
+  "g_per_h_per_kg_alloy": 8.840834740682537,
+  "kWh_per_kg": 13.965947163577228,
+  "taken_kg": 0.10314293489708781
+ },
+ {
+  "bed": "graphite",
+  "minutes": 10,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.2193850903774015,
+  "kg_per_h": 0.6581552711322045,
+  "g_per_h_per_kg_alloy": 9.402218159031493,
+  "kWh_per_kg": 10.310263735276154,
+  "taken_kg": 0.21938513107328328
+ },
+ {
+  "bed": "graphite",
+  "minutes": 15,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.3098155475718518,
+  "kg_per_h": 0.6196310951437036,
+  "g_per_h_per_kg_alloy": 8.851872787767196,
+  "kWh_per_kg": 9.344001813120563,
+  "taken_kg": 0.3098155479028959
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.36714214346183116,
+  "kg_per_h": 0.5507132151927467,
+  "g_per_h_per_kg_alloy": 7.867331645610669,
+  "kWh_per_kg": 8.995391908535801,
+  "taken_kg": 0.3671421269367854
+ },
+ {
+  "bed": "graphite",
+  "minutes": 30,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.40527285359104237,
+  "kg_per_h": 0.40527285359104237,
+  "g_per_h_per_kg_alloy": 5.789612194157748,
+  "kWh_per_kg": 8.83644005895344,
+  "taken_kg": 0.40527321126690463
+ },
+ {
+  "bed": "graphite",
+  "minutes": 45,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.41048655134376055,
+  "kg_per_h": 0.27365770089584035,
+  "g_per_h_per_kg_alloy": 3.909395727083434,
+  "kWh_per_kg": 8.817765730594832,
+  "taken_kg": 0.4104871318585035
+ },
+ {
+  "bed": "graphite",
+  "minutes": 60,
+  "outlet_bar": 80,
+  "kg_per_cycle": 0.41080811597160505,
+  "kg_per_h": 0.20540405798580252,
+  "g_per_h_per_kg_alloy": 2.9343436855114646,
+  "kWh_per_kg": 8.81649223582005,
+  "taken_kg": 0.4108081010789606
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 50,
+  "kg_per_cycle": 0.3724223589684277,
+  "kg_per_h": 0.5586335384526415,
+  "g_per_h_per_kg_alloy": 7.9804791207520225,
+  "kWh_per_kg": 8.89016630847987,
+  "taken_kg": 0.3724224400167544
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 60,
+  "kg_per_cycle": 0.3706539231781605,
+  "kg_per_h": 0.5559808847672407,
+  "g_per_h_per_kg_alloy": 7.94258406810344,
+  "kWh_per_kg": 8.92514838678805,
+  "taken_kg": 0.37065421586008007
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 70,
+  "kg_per_cycle": 0.36889778753561275,
+  "kg_per_h": 0.5533466813034191,
+  "g_per_h_per_kg_alloy": 7.904952590048845,
+  "kWh_per_kg": 8.960206853340074,
+  "taken_kg": 0.36889768521416233
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 90,
+  "kg_per_cycle": 0.365376865391569,
+  "kg_per_h": 0.5480652980873535,
+  "g_per_h_per_kg_alloy": 7.829504258390765,
+  "kWh_per_kg": 9.030778444722447,
+  "taken_kg": 0.3653768713449961
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 100,
+  "kg_per_cycle": 0.3631787268893336,
+  "kg_per_h": 0.5447680903340004,
+  "g_per_h_per_kg_alloy": 7.782401290485721,
+  "kWh_per_kg": 9.068064654063658,
+  "taken_kg": 0.36317877714850333
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 110,
+  "kg_per_cycle": 0.3246350786031629,
+  "kg_per_h": 0.4869526179047443,
+  "g_per_h_per_kg_alloy": 6.956465970067776,
+  "kWh_per_kg": 9.357323047217438,
+  "taken_kg": 0.32463665496986005
+ },
+ {
+  "bed": "graphite",
+  "minutes": 20,
+  "outlet_bar": 120,
+  "kg_per_cycle": 0.06104695485092626,
+  "kg_per_h": 0.09157043227638939,
+  "g_per_h_per_kg_alloy": 1.3081490325198486,
+  "kWh_per_kg": 20.9894809454507,
+  "taken_kg": 0.06104597529661571
+ }
+]

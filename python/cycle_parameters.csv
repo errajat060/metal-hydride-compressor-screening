@@ -1,0 +1,25 @@
+name,value,unit,component,origin,note
+area,1,m^2,Both beds,assumed,Results are per square metre of heat exchanger and bed
+thickness,0.01,m,Both beds,assumed,10 mm layer
+conduction,2.4,W/(m*K),Both beds,published,Plain bed from Wang et al. (2026). Pressed with graphite: 19 from Rodriguez Sanchez et al. (2003)
+transfer,1000,W/(m^2*K),Both beds,assumed,Water side
+density,3500,kg/m^3,Both beds,assumed,Alloy per volume of the bed
+heat_capacity,500,J/(kg*K),Both beds,assumed,Same value as in model.py
+capacity,0.012,1,Both beds,assumed,Usable hydrogen per alloy. Same value as in model.py
+pores,0.5,1,Both beds,assumed,Share of the bed that is filled with gas
+hyst,0.2,1,Both beds,assumed,Same value as in model.py
+Ca,59.187,1/s,Both beds,published,LaNi5 from Ranjith and Satheesh (2026). Assumed to hold for both alloys
+Ea,21179.6,J/mol,Both beds,published,LaNi5 from Ranjith and Satheesh (2026). Assumed to hold for both alloys
+Cd,9.57,1/s,Both beds,published,LaNi5 from Ranjith and Satheesh (2026). Assumed to hold for both alloys
+Ed,16473,J/mol,Both beds,published,LaNi5 from Ranjith and Satheesh (2026). Assumed to hold for both alloys
+dH1,28100,J/mol,Bed 1,published,TiFe from Modi and Aguey-Zinsou (2021)
+dS1,106,J/(mol*K),Bed 1,published,TiFe from Modi and Aguey-Zinsou (2021)
+dH2,21100,J/mol,Bed 2,published,MmNi5 from Modi and Aguey-Zinsou (2021)
+dS2,97,J/(mol*K),Bed 2,published,MmNi5 from Modi and Aguey-Zinsou (2021)
+opening,0.001,kg/(s*bar),Check valves,assumed,Flow per bar of pressure difference
+supply,10,bar,Supply,assumed,Same value as in model.py
+outlet,80,bar,Outlet,assumed,Changed in cycle.py from 50 to 120
+cold,293.15,K,Water,assumed,20 C
+hot,373.15,K,Water,assumed,100 C
+half,1200,s,Water,assumed,Time until hot and cold water are swapped. Changed in cycle.py from 5 to 60 minutes
+ramp,20,s,Water,assumed,Duration of each swap

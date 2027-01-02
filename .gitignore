@@ -6,3 +6,6 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 ~$*
+*.fls
+*.fdb_latexmk
+*.synctex.gz

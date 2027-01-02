@@ -20,6 +20,15 @@
       "problemMatcher": []
     },
     {
+      "label": "Python: both beds over time",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "python/cycle.py"
+      ],
+      "problemMatcher": []
+    },
+    {
       "label": "GAMS: both models",
       "type": "shell",
       "command": "gams model.gms lo=2 && gams explore.gms lo=2",

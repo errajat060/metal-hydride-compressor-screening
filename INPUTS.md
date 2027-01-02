@@ -11,5 +11,6 @@ The values stand in [python/model.py](python/model.py). "Own assumption" means t
 | Heat capacity of the alloys | 500 J/(kg K) | own assumption |
 | Usable capacity | 1.2 % of the alloy mass | own assumption |
 | Mechanical compressor | 3 stages, 55 % efficiency | own assumption |
+| Beds over time: heat conduction, speed constants, sizes | listed with source or as assumed | [python/cycle_parameters.csv](python/cycle_parameters.csv) |
 
 All references of the study are in the [README](README.md#thanks-to-the-authors-this-work-relies-on) and in the [paper](paper/paper.pdf).

@@ -64,11 +64,33 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 
 ![Main result](figures/fig2_outlet.png)
 
+## How much hydrogen per hour?
+
+At the highest pressure of the table above, nothing flows any more. So I followed two beds over time: TiFe and MmNi5, hot water at 100 °C, cold water at 20 °C, and three check valves.
+
+![Pressure in both beds, and flow for different swap times and outlet pressures](figures/cycle.png)
+
+| Minutes until hot and cold are swapped | Plain bed, kg/h per m² | Heat, kWh/kg | With graphite, kg/h per m² | Heat, kWh/kg |
+|---:|---:|---:|---:|---:|
+| 5 | 0.29 | 21.7 | 0.62 | 14.0 |
+| 10 | 0.37 | 12.9 | 0.66 | 10.3 |
+| 15 | 0.39 | 10.7 | 0.62 | 9.3 |
+| 20 | 0.39 | 9.7 | 0.55 | 9.0 |
+| 30 | 0.36 | 9.0 | 0.41 | 8.8 |
+| 60 | 0.21 | 8.8 | 0.21 | 8.8 |
+
+- **The flow stays almost constant up to 100 bar and nearly stops at 120 bar.** The 122 bar from the screening are a limit, not an operating point.
+- **Graphite saves alloy:** 1 kg of hydrogen per hour needs about 106 kg of alloy instead of 179 kg.
+- Swapping too fast wastes heat, swapping too slowly wastes time.
+
+The speed constants were measured for LaNi5 and are assumed to hold for both alloys. This part was solved in Python only ([python/cycle.py](python/cycle.py)). All 24 values with their sources are in [python/cycle_parameters.csv](python/cycle_parameters.csv).
+
 ## One question, several programs
 
 | Program | File | Job |
 |---|---|---|
 | Python (NumPy, SciPy, pandas) | [python/model.py](python/model.py) | main model |
+| Python (SciPy) | [python/cycle.py](python/cycle.py) | both beds over time: flow per hour |
 | Python (Matplotlib) | [python/run_all.py](python/run_all.py), [python/animate.py](python/animate.py) | figures and animation |
 | MATLAB R2026b | [matlab/model.m](matlab/model.m) | independent calculation |
 | MATLAB R2026b | [matlab/explore.m](matlab/explore.m) | lowest heat source temperature, solved with fzero |
@@ -96,7 +118,7 @@ An empty field means that the program was not used for this number. The [tests](
 
 ## Knowledge used in this project
 
-**Engineering and economics:** thermodynamics of metal hydrides, real-gas behaviour, material screening, Monte Carlo uncertainty analysis, integer programming, use of waste heat.
+**Engineering and economics:** thermodynamics of metal hydrides, real-gas behaviour, material screening, Monte Carlo uncertainty analysis, integer programming, heat and mass balances over time, use of waste heat.
 
 **Software:** Python, NumPy, SciPy, pandas, Matplotlib, Jupyter, MATLAB, GAMS, Excel, LaTeX, Git and GitHub Actions.
 
@@ -109,6 +131,7 @@ The CSV and JSON files in `results/` were produced by the programs in this repos
 ```bash
 pip install -r requirements.txt
 python python/run_all.py
+python python/cycle.py
 python python/animate.py
 python python/reading_page.py
 python -m pytest tests
