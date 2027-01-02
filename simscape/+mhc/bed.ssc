@@ -1,0 +1,70 @@
+component bed
+% Metal hydride bed
+% Takes up hydrogen when it is cold and releases it at a higher pressure when it is hot.
+% One temperature, one filled share and one gas pressure. Same equations as python/cycle.py.
+
+nodes
+    G = mhc.hydrogen;                   % G:top
+    H = foundation.thermal.thermal;     % H:bottom
+end
+parameters
+    volume = {0.01, 'm^3'};             % Volume of the bed
+    density = {3500, 'kg/m^3'};         % Alloy per volume of the bed
+    pores = {0.5, '1'};                 % Share of the bed that is filled with gas
+    cp = {500, 'J/(kg*K)'};             % Heat capacity of the alloy
+    w = {0.012, '1'};                   % Hydrogen per alloy when full
+    dH = {28100, 'J/mol'};              % Reaction heat per mol of hydrogen
+    dS = {106, 'J/(mol*K)'};            % Reaction entropy
+    hyst = {0.2, '1'};                  % ln(uptake pressure/release pressure)
+    Ca = {59.187, '1/s'};               % Uptake, rate constant
+    Ea = {21179.6, 'J/mol'};            % Uptake, activation energy
+    Cd = {9.57, '1/s'};                 % Release, rate constant
+    Ed = {16473, 'J/mol'};              % Release, activation energy
+    T0 = {293.15, 'K'};                 % Temperature at the start
+    p0 = {10, 'bar'};                   % Pressure at the start
+    x0 = {0.5, '1'};                    % Filled share at the start
+end
+parameters (Access = private)
+    R = {8.314462, 'J/(mol*K)'};
+    molar = {2.01588e-3, 'kg/mol'};
+    B = {15.84e-6, 'm^3/mol'};          % Own volume of the hydrogen molecules, real gas
+end
+variables
+    T = {293.15, 'K'};                  % Temperature
+    x = {0.5, '1'};                     % Filled share
+    gas = {0.01, 'kg'};                 % Hydrogen in the pores
+end
+variables (Access = protected)
+    mdot = {0, 'kg/s'};                 % Hydrogen into the bed
+    Q = {0, 'W'};                       % Heat into the bed
+end
+variables (ExternalAccess = observe)
+    p = {10, 'bar'};                    % Gas pressure
+end
+branches
+    mdot : G.mdot -> *;
+    Q : H.Q -> *;
+end
+equations (Initial = true)
+    T == T0;
+    p == p0;
+    x == x0;
+end
+equations
+    let
+        ln_f = log(value(p, 'bar')) + B*p/(R*T);
+        ln_d = dS/R - dH/(R*T);
+        up = Ca*exp(-Ea/(R*T))*max(ln_f - ln_d - hyst, 0)*(1 - x);
+        down = Cd*exp(-Ed/(R*T))*min(exp(ln_f - ln_d) - 1, 0)*x;
+        r = up + down;
+        alloy = volume*density;
+    in
+        p == G.p;
+        T == H.T;
+        gas == volume*pores*p*molar/(R*T + B*p);
+        der(x) == r;
+        der(gas) == mdot - alloy*w*r;
+        alloy*cp*der(T) == Q + alloy*w*dH/molar*r;
+    end
+end
+end

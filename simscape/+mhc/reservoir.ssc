@@ -1,0 +1,20 @@
+component reservoir
+% Hydrogen at constant pressure
+% The supply or the outlet. It gives or takes any flow.
+
+nodes
+    G = mhc.hydrogen;        % G:right
+end
+parameters
+    pressure = {10, 'bar'};  % Pressure
+end
+variables (Access = protected)
+    mdot = {0, 'kg/s'};      % Flow out of the reservoir
+end
+branches
+    mdot : * -> G.mdot;
+end
+equations
+    G.p == pressure;
+end
+end

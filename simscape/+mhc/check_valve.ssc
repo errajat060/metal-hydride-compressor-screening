@@ -1,0 +1,25 @@
+component check_valve
+% Check valve
+% Lets hydrogen flow from A to B only. The flow F grows with the pressure difference.
+
+outputs
+    F = {0, 'kg/s'};                 % F:right
+end
+nodes
+    A = mhc.hydrogen;                % A:left
+    B = mhc.hydrogen;                % B:right
+end
+parameters
+    opening = {1e-3, 'kg/(s*bar)'};  % Flow per pressure difference
+end
+variables (Access = protected)
+    mdot = {0, 'kg/s'};              % Flow from A to B
+end
+branches
+    mdot : A.mdot -> B.mdot;
+end
+equations
+    mdot == opening*max(A.p - B.p, 0);
+    F == mdot;
+end
+end

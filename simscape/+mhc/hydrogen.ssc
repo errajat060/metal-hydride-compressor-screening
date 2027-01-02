@@ -1,0 +1,11 @@
+domain hydrogen
+% Hydrogen line
+% Pressure is the same in every connected port, and the mass flows add up to zero.
+
+variables
+    p = {10, 'bar'};         % Absolute pressure
+end
+variables (Balancing = true)
+    mdot = {0, 'kg/s'};      % Mass flow
+end
+end

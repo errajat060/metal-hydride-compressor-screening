@@ -1,0 +1,47 @@
+name: MATLAB model
+on:
+  push:
+    branches: [matlab-models]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install numpy scipy pandas matplotlib pytest
+      - name: Virtual screen for the picture of the model
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends xvfb
+          Xvfb :99 -screen 0 1920x1080x24 &
+          echo "DISPLAY=:99" >> "$GITHUB_ENV"
+      - uses: matlab-actions/setup-matlab@v3
+        with:
+          products: Simulink Simscape
+      - name: Build the model and run all cases
+        uses: matlab-actions/run-command@v3
+        with:
+          command: cd("simscape"); try, build_model; run_cases; catch err, writelines(getReport(err, "extended", "hyperlinks", "off"), "../error.txt"); exit(1); end
+      - name: Compare with Python
+        run: python -m pytest -q tests/test_matlab_models.py 2>&1 | tee compare.txt; exit "${PIPESTATUS[0]}"
+        shell: bash
+      - name: Show errors and results
+        if: always()
+        run: |
+          note() { [ -f "$3" ] && echo "::$1 title=$2::$(head -c 3500 "$3" | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')" || true; }
+          note error "MATLAB" error.txt
+          note notice "Results" results/simscape.csv
+          note notice "Comparison with Python" compare.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: matlab-model
+          path: |
+            simscape/*.slx
+            figures/simscape_model.png
+            results/simscape.csv
