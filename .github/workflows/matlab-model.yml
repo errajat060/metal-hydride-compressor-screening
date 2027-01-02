@@ -37,6 +37,12 @@ jobs:
           note error "MATLAB" error.txt
           note notice "Results" results/simscape.csv
           note notice "Comparison with Python" compare.txt
+      - name: Pack the picture
+        run: pip install pillow && python send.py pack
+      - run: python send.py 0
+      - run: python send.py 1
+      - run: python send.py 2
+      - run: python send.py 3
       - uses: actions/upload-artifact@v4
         if: always()
         with:
