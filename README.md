@@ -135,6 +135,15 @@ See the section *Limitations* in the paper.
 - [Pipeline or on-site electrolysis? Hydrogen for a 100 MW consumer in south-west Germany](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany)
 - [What is a flexible electrolyzer worth on the German electricity market of 2025?](https://github.com/errajat060/electrolyzer-day-ahead-market-2025)
 
+<!-- related -->
+## Related projects
+
+- [Why does a hydrogen vessel get hot when it is filled?](https://github.com/errajat060/compressed-hydrogen-bunkering)
+- [Can the waste heat of an electrolyzer warm homes?](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
+- [Hydrogen for trains and buses in an Italian valley](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt)
+- [All my projects](https://github.com/errajat060/energy-modelling-projects)
+<!-- /related -->
+
 ## Questions and thanks
 
 - **A question or a mistake?** [Open an issue](https://github.com/errajat060/metal-hydride-compressor-screening/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
