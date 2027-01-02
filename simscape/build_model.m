@@ -41,6 +41,8 @@ for k = 1:2
     add(heat + "Thermal Elements/Convective Heat Transfer", "Convection " + n, [x+40 340 x+80 380], "Orientation", "up", ...
         "area", "area", "heat_tr_coeff", "transfer");
     add(heat + "Thermal Sources/Controlled Temperature Source", "Water " + n, [x+40 430 x+80 470]);
+    % the source gives a difference of temperatures, so its other port needs 0 K
+    add(heat + "Thermal Elements/Thermal Reference", "Absolute zero " + n, [x+50 510 x+70 530]);
     add("simulink/Sources/From Workspace", "Hot and cold " + n, [x-110 435 x-50 465], "VariableName", "water" + n);
     add(toPS, "PS " + n, [x-20 440 x 460], "Unit", "K");
 end
@@ -60,7 +62,8 @@ links = {
     };
 for k = ["1", "2"]
     links = [links; {"Conduction " + k, "B", "Bed " + k + " " + alloys(double(k)), "H"; "Convection " + k, "B", "Conduction " + k, "A"; ...
-        "Water " + k, "B", "Convection " + k, "A"; "PS " + k, "", "Water " + k, "S"}]; %#ok<AGROW>
+        "Water " + k, "B", "Convection " + k, "A"; "PS " + k, "", "Water " + k, "S"; ...
+        "Water " + k, "A", "Absolute zero " + k, ""}]; %#ok<AGROW>
 end
 for k = 1:size(links, 1)
     try
